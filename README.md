@@ -1,6 +1,8 @@
 # HoudiniArnoldSuite
 Arnold Tool for Native Houdini for Lighting
 
+https://youtu.be/hUR2Bp73JgQ
+
 Sharing a custom tool, I've been working on for Arnold in Native Houdini.
 
 It brings a few useful lighting and pipeline tools together in one place, making some of the everyday tasks a little easier.
